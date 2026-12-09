@@ -5,7 +5,78 @@
     "platform": "Amazon",
     "category": "Electronics",
     "product_url": "https://www.amazon.in/dp/B09N3ZNHTY",
-    "image_url": "https://m.media-amazon.com/images/I/51HBom8xz7L._SL1500_.jpg",
+    "image_url": "https://m.media-amazon.com/images/I/61KNJav3S9L._SX679_.jpg",
+    "baseline_normal_price": 1299,
     "normal_price": 1299
+  },
+  {
+    "id": "flp-noise-pulse-2-max",
+    "title": "NoiseFit ColorFit Pulse 2 Max 1.85\" Smartwatch",
+    "platform": "Flipkart",
+    "category": "Electronics",
+    "product_url": "https://www.flipkart.com/noisefit-colorfit-pulse-2-max-1-85-tft-display-bluetooth-calling-voice-assistant-smartwatch/p/itmacb353036720d",
+    "image_url": "https://rukminim3.flixcart.com/image/480/480/xif0q/smartwatch/y/c/8/47-wrb-sw-colorfitpulse2max-std-blu-mid-blu-android-ios-noisefit-original-imahgz4hn2zgs5jg.jpeg?q=20",
+    "baseline_normal_price": 1499,
+    "normal_price": 1499
+  },
+  {
+    "id": "flp-boat-stone-352",
+    "title": "boAt Stone 352/350 10W Bluetooth Speaker",
+    "platform": "Flipkart",
+    "category": "Electronics",
+    "product_url": "https://www.flipkart.com/boat-stone-352-350-up-12-hours-nonstop-playback-10-w-bluetooth-soundbar/p/itm067c71b511ee3",
+    "image_url": "https://rukminim3.flixcart.com/image/480/480/xif0q/speaker/soundbar/v/t/d/stone-352-350-portable-speaker-with-10w-signature-sound-12-hrs-original-imahf7bpnh7e8ghz.jpeg?q=20",
+    "baseline_normal_price": 1699,
+    "normal_price": 1699
+  },
+  {
+    "id": "flp-prestige-iris-750w",
+    "title": "Prestige IRIS 750W Juicer Mixer Grinder (4 Jars)",
+    "platform": "Flipkart",
+    "category": "Home & Kitchen",
+    "product_url": "https://www.flipkart.com/prestige-iris-3-stainless-steel-jar-1-juicer-750-mixer-grinder-3-jars-white-blue/p/itmcaa865f9a93f2",
+    "image_url": "https://rukminim2.flixcart.com/image/480/480/xif0q/mixer-grinder-juicer/5/b/9/-original-imahbk3qpxsqbc8f.jpeg?q=80",
+    "baseline_normal_price": 3199,
+    "normal_price": 3199
+  },
+  {
+    "id": "flp-milton-thermosteel-1000",
+    "title": "MILTON Plain Lid 1000 ml Thermosteel Flask",
+    "platform": "Flipkart",
+    "category": "Home & Kitchen",
+    "product_url": "https://www.flipkart.com/milton-plain-lid-1000-thermosteel-water-bottle-isi-certified-24-hr-hot-cold-ml-steel-flask/p/itm2a192e9630eef",
+    "image_url": "https://rukminim2.flixcart.com/image/480/480/xif0q/bottle/v/8/k/1000-thermosteel-1-ec-tms-fis-0047-steelplainco-milton-original-imah3zwxxwggtg7z.jpeg?q=20",
+    "baseline_normal_price": 1315,
+    "normal_price": 1315
+  },
+  {
+    "id": "flp-american-tourister-fizz-32l",
+    "title": "AMERICAN TOURISTER Fizz 32L Backpack",
+    "platform": "Flipkart",
+    "category": "Bags & Luggage",
+    "product_url": "https://www.flipkart.com/american-tourister-fizz-greyish-bue-32-l-backpack/p/itma32c3c9a7951a",
+    "image_url": "https://rukminim3.flixcart.com/image/480/580/xif0q/backpack/i/0/i/-original-imahfskaqsdrrzjf.jpeg?q=20",
+    "baseline_normal_price": 1299,
+    "normal_price": 1299
+  },
+  {
+    "id": "flp-campus-hurricane-shoes",
+    "title": "CAMPUS HURRICANE Running Shoes For Men",
+    "platform": "Flipkart",
+    "category": "Footwear",
+    "product_url": "https://www.flipkart.com/campus-hurricane-running-shoes-men/p/itm4d0125d9c2c65",
+    "image_url": "https://rukminim3.flixcart.com/image/480/640/xif0q/shoe/6/n/g/9-6g-842-9-campus-bt-grn-blk-watermarked-original-imahhdjhbpncmxtz.jpeg?q=20",
+    "baseline_normal_price": 1699,
+    "normal_price": 1699
+  },
+  {
+    "id": "flp-fastrack-bare-basic-watch",
+    "title": "Fastrack Bare Basic Analog Watch For Men",
+    "platform": "Flipkart",
+    "category": "Watches",
+    "product_url": "https://www.flipkart.com/fastrack-bare-basic-analog-watch-men/p/itmf3zhmr65wga32",
+    "image_url": "https://rukminim3.flixcart.com/image/480/580/xif0q/watch/0/i/j/-original-imahfsze6gb5gz4u.jpeg?q=20",
+    "baseline_normal_price": 2195,
+    "normal_price": 2195
   }
 ]

@@ -197,7 +197,7 @@ def check_product(product: dict):
     """Ek product ka live price check karo. Deal mile to deal dict, warna None."""
     pid = product.get("id", "?")
     url = product.get("product_url", "")
-    normal = product.get("normal_price")
+    normal = product.get("normal_price") or product.get("baseline_normal_price")
     if not url or not normal:
         print(f"[{pid}] skip — product_url ya normal_price missing.")
         return None
