@@ -1,7 +1,20 @@
 {
-  "last_updated": "2026-12-11T07:29:15+05:30",
-  "total_deals": 3,
+  "last_updated": "2026-12-11T23:09:15+05:30",
+  "total_deals": 4,
   "deals": [
+    {
+      "id": "flp-milton-thermosteel-1000",
+      "title": "MILTON Plain Lid 1000 ml Thermosteel Flask",
+      "platform": "Flipkart",
+      "category": "Home & Kitchen",
+      "image_url": "https://rukminim2.flixcart.com/image/480/480/xif0q/bottle/v/8/k/1000-thermosteel-1-ec-tms-fis-0047-steelplainco-milton-original-imah3zwxxwggtg7z.jpeg?q=20",
+      "normal_price": 1315,
+      "deal_price": 982,
+      "discount_percent": 25,
+      "deal_score": "Good",
+      "product_url": "https://www.flipkart.com/milton-plain-lid-1000-thermosteel-water-bottle-isi-certified-24-hr-hot-cold-ml-steel-flask/p/itm2a192e9630eef",
+      "detected_at": "2026-12-11T23:09:15+05:30"
+    },
     {
       "id": "flp-prestige-iris-750w",
       "title": "Prestige IRIS 750W Juicer Mixer Grinder (4 Jars)",
