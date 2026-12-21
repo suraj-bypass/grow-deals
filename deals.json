@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-21T15:20:01+05:30",
-  "total_deals": 1,
+  "last_updated": "2026-12-22T01:04:38+05:30",
+  "total_deals": 2,
   "deals": [
     {
       "id": "flp-campus-hurricane-shoes",
@@ -9,11 +9,24 @@
       "category": "Footwear",
       "image_url": "https://rukminim3.flixcart.com/image/480/640/xif0q/shoe/6/n/g/9-6g-842-9-campus-bt-grn-blk-watermarked-original-imahhdjhbpncmxtz.jpeg?q=20",
       "normal_price": 1699,
-      "deal_price": 883,
-      "discount_percent": 48,
+      "deal_price": 821,
+      "discount_percent": 52,
       "deal_score": "Hot",
       "product_url": "https://www.flipkart.com/campus-hurricane-running-shoes-men/p/itm4d0125d9c2c65",
-      "detected_at": "2026-12-18T17:26:14+05:30"
+      "detected_at": "2026-12-22T01:04:38+05:30"
+    },
+    {
+      "id": "flp-prestige-iris-750w",
+      "title": "Prestige IRIS 750W Juicer Mixer Grinder (4 Jars)",
+      "platform": "Flipkart",
+      "category": "Home & Kitchen",
+      "image_url": "https://rukminim2.flixcart.com/image/480/480/xif0q/mixer-grinder-juicer/5/b/9/-original-imahbk3qpxsqbc8f.jpeg?q=80",
+      "normal_price": 3199,
+      "deal_price": 1749,
+      "discount_percent": 45,
+      "deal_score": "Hot",
+      "product_url": "https://www.flipkart.com/prestige-iris-3-stainless-steel-jar-1-juicer-750-mixer-grinder-3-jars-white-blue/p/itmcaa865f9a93f2",
+      "detected_at": "2026-12-22T01:04:38+05:30"
     }
   ]
 }
