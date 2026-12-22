@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-22T21:19:20+05:30",
-  "total_deals": 3,
+  "last_updated": "2026-12-23T02:37:38+05:30",
+  "total_deals": 4,
   "deals": [
     {
       "id": "flp-campus-hurricane-shoes",
@@ -9,11 +9,24 @@
       "category": "Footwear",
       "image_url": "https://rukminim3.flixcart.com/image/480/640/xif0q/shoe/6/n/g/9-6g-842-9-campus-bt-grn-blk-watermarked-original-imahhdjhbpncmxtz.jpeg?q=20",
       "normal_price": 1699,
-      "deal_price": 917,
-      "discount_percent": 46,
+      "deal_price": 951,
+      "discount_percent": 44,
       "deal_score": "Hot",
       "product_url": "https://www.flipkart.com/campus-hurricane-running-shoes-men/p/itm4d0125d9c2c65",
-      "detected_at": "2026-12-22T21:19:20+05:30"
+      "detected_at": "2026-12-23T02:37:38+05:30"
+    },
+    {
+      "id": "amz-boat-airdopes-141",
+      "title": "boAt Airdopes 141 Bluetooth TWS Earbuds",
+      "platform": "Amazon",
+      "category": "Electronics",
+      "image_url": "https://m.media-amazon.com/images/I/61KNJav3S9L._SX679_.jpg",
+      "normal_price": 1399,
+      "deal_price": 999,
+      "discount_percent": 29,
+      "deal_score": "Good",
+      "product_url": "https://www.amazon.in/dp/B09N3ZNHTY",
+      "detected_at": "2026-12-23T02:37:38+05:30"
     },
     {
       "id": "flp-noise-pulse-2-max",
@@ -22,11 +35,11 @@
       "category": "Electronics",
       "image_url": "https://rukminim3.flixcart.com/image/480/480/xif0q/smartwatch/y/c/8/47-wrb-sw-colorfitpulse2max-std-blu-mid-blu-android-ios-noisefit-original-imahgz4hn2zgs5jg.jpeg?q=20",
       "normal_price": 1499,
-      "deal_price": 999,
-      "discount_percent": 33,
+      "deal_price": 1099,
+      "discount_percent": 27,
       "deal_score": "Good",
       "product_url": "https://www.flipkart.com/noisefit-colorfit-pulse-2-max-1-85-tft-display-bluetooth-calling-voice-assistant-smartwatch/p/itmacb353036720d",
-      "detected_at": "2026-12-22T21:19:20+05:30"
+      "detected_at": "2026-12-23T02:37:38+05:30"
     },
     {
       "id": "flp-prestige-iris-750w",
