@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-23T02:37:38+05:30",
-  "total_deals": 4,
+  "last_updated": "2026-12-23T06:48:28+05:30",
+  "total_deals": 3,
   "deals": [
     {
       "id": "flp-campus-hurricane-shoes",
@@ -13,19 +13,6 @@
       "discount_percent": 44,
       "deal_score": "Hot",
       "product_url": "https://www.flipkart.com/campus-hurricane-running-shoes-men/p/itm4d0125d9c2c65",
-      "detected_at": "2026-12-23T02:37:38+05:30"
-    },
-    {
-      "id": "amz-boat-airdopes-141",
-      "title": "boAt Airdopes 141 Bluetooth TWS Earbuds",
-      "platform": "Amazon",
-      "category": "Electronics",
-      "image_url": "https://m.media-amazon.com/images/I/61KNJav3S9L._SX679_.jpg",
-      "normal_price": 1399,
-      "deal_price": 999,
-      "discount_percent": 29,
-      "deal_score": "Good",
-      "product_url": "https://www.amazon.in/dp/B09N3ZNHTY",
       "detected_at": "2026-12-23T02:37:38+05:30"
     },
     {
