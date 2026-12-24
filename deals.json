@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-24T12:21:43+05:30",
-  "total_deals": 3,
+  "last_updated": "2026-12-24T19:58:46+05:30",
+  "total_deals": 2,
   "deals": [
     {
       "id": "flp-campus-hurricane-shoes",
@@ -27,19 +27,6 @@
       "deal_score": "Good",
       "product_url": "https://www.flipkart.com/noisefit-colorfit-pulse-2-max-1-85-tft-display-bluetooth-calling-voice-assistant-smartwatch/p/itmacb353036720d",
       "detected_at": "2026-12-23T02:37:38+05:30"
-    },
-    {
-      "id": "flp-prestige-iris-750w",
-      "title": "Prestige IRIS 750W Juicer Mixer Grinder (4 Jars)",
-      "platform": "Flipkart",
-      "category": "Home & Kitchen",
-      "image_url": "https://rukminim2.flixcart.com/image/480/480/xif0q/mixer-grinder-juicer/5/b/9/-original-imahbk3qpxsqbc8f.jpeg?q=80",
-      "normal_price": 3199,
-      "deal_price": 1999,
-      "discount_percent": 38,
-      "deal_score": "Good",
-      "product_url": "https://www.flipkart.com/prestige-iris-3-stainless-steel-jar-1-juicer-750-mixer-grinder-3-jars-white-blue/p/itmcaa865f9a93f2",
-      "detected_at": "2026-12-22T07:21:38+05:30"
     }
   ]
 }
