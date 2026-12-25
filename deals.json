@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-25T18:12:27+05:30",
-  "total_deals": 2,
+  "last_updated": "2026-12-26T00:30:21+05:30",
+  "total_deals": 1,
   "deals": [
     {
       "id": "flp-campus-hurricane-shoes",
@@ -14,19 +14,6 @@
       "deal_score": "Hot",
       "product_url": "https://www.flipkart.com/campus-hurricane-running-shoes-men/p/itm4d0125d9c2c65",
       "detected_at": "2026-12-25T18:12:27+05:30"
-    },
-    {
-      "id": "flp-noise-pulse-2-max",
-      "title": "NoiseFit ColorFit Pulse 2 Max 1.85\" Smartwatch",
-      "platform": "Flipkart",
-      "category": "Electronics",
-      "image_url": "https://rukminim3.flixcart.com/image/480/480/xif0q/smartwatch/y/c/8/47-wrb-sw-colorfitpulse2max-std-blu-mid-blu-android-ios-noisefit-original-imahgz4hn2zgs5jg.jpeg?q=20",
-      "normal_price": 1499,
-      "deal_price": 1099,
-      "discount_percent": 27,
-      "deal_score": "Good",
-      "product_url": "https://www.flipkart.com/noisefit-colorfit-pulse-2-max-1-85-tft-display-bluetooth-calling-voice-assistant-smartwatch/p/itmacb353036720d",
-      "detected_at": "2026-12-23T02:37:38+05:30"
     }
   ]
 }
