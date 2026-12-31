@@ -1,7 +1,20 @@
 {
-  "last_updated": "2026-12-31T08:45:10+05:30",
-  "total_deals": 1,
+  "last_updated": "2026-12-31T16:25:13+05:30",
+  "total_deals": 2,
   "deals": [
+    {
+      "id": "flp-prestige-iris-750w",
+      "title": "Prestige IRIS 750W Juicer Mixer Grinder (4 Jars)",
+      "platform": "Flipkart",
+      "category": "Home & Kitchen",
+      "image_url": "https://rukminim2.flixcart.com/image/480/480/xif0q/mixer-grinder-juicer/5/b/9/-original-imahbk3qpxsqbc8f.jpeg?q=80",
+      "normal_price": 3299,
+      "deal_price": 2299,
+      "discount_percent": 30,
+      "deal_score": "Good",
+      "product_url": "https://www.flipkart.com/prestige-iris-3-stainless-steel-jar-1-juicer-750-mixer-grinder-3-jars-white-blue/p/itmcaa865f9a93f2",
+      "detected_at": "2026-12-31T16:25:13+05:30"
+    },
     {
       "id": "flp-campus-hurricane-shoes",
       "title": "CAMPUS HURRICANE Running Shoes For Men",
@@ -9,11 +22,11 @@
       "category": "Footwear",
       "image_url": "https://rukminim3.flixcart.com/image/480/640/xif0q/shoe/6/n/g/9-6g-842-9-campus-bt-grn-blk-watermarked-original-imahhdjhbpncmxtz.jpeg?q=20",
       "normal_price": 1699,
-      "deal_price": 934,
-      "discount_percent": 45,
-      "deal_score": "Hot",
+      "deal_price": 1199,
+      "discount_percent": 29,
+      "deal_score": "Good",
       "product_url": "https://www.flipkart.com/campus-hurricane-running-shoes-men/p/itm4d0125d9c2c65",
-      "detected_at": "2026-12-29T14:00:14+05:30"
+      "detected_at": "2026-12-31T16:25:13+05:30"
     }
   ]
 }
